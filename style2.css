@@ -1,0 +1,21 @@
+body{
+	background-color: lightyellow;
+}
+h3{
+	text-align: center;
+	color: green;
+	font-family: fantasy;
+	}
+
+#hi5{
+	text-align:center ;
+	color: red;
+	font-family: fantasy;
+
+}
+
+.para1{
+	color: darkred;
+	font-size: 20px;
+	font-family: sans-serif;
+  }
